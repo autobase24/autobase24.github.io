@@ -1,3 +1,3 @@
-# mifkola98-wq.github.io
+# autobase24.github.io
 
-Корневая страница AUTOBASE для Chevrolet Niva и файл подтверждения Яндекс Вебмастера. Основной сайт: https://mifkola98-wq.github.io/niva-wiki/
+Корневая страница AUTOBASE для Chevrolet Niva и файл подтверждения Яндекс Вебмастера. Основной сайт: https://autobase24.github.io/niva-wiki/

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mifkola98-wq.github.io/niva-wiki/sitemap.xml
+Sitemap: https://autobase24.github.io/niva-wiki/sitemap.xml
